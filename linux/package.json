@@ -1,0 +1,17 @@
+{
+  "name": "alexa-scene-manager-linux",
+  "version": "0.1.3",
+  "private": true,
+  "type": "module",
+  "description": "Terminal-only Alexa scene management with local headless sign-in.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:browser": "ALEXA_BROWSER_TESTS=1 node --test"
+  },
+  "dependencies": {
+    "playwright-core": "1.65.2"
+  }
+}
