@@ -149,13 +149,6 @@ From a repository checkout containing the `linux` directory:
 cd linux
 ```
 
-Or, from the directory containing the standalone Linux archive:
-
-```bash
-tar -xzf AlexaSceneManager-Linux-CLI-v0.1.3.tar.gz
-cd alexa-scene-manager-linux
-```
-
 ### 3. Install application, OS, and browser dependencies
 
 Run these commands from the Linux project directory:
@@ -198,23 +191,6 @@ To display command-line help:
 ```bash
 ./manage-alexa-scenes.sh --help
 ```
-
-### SSH and terminal-only servers
-
-If transferring the archive from another computer, replace `user@server` with
-your SSH destination:
-
-```bash
-scp AlexaSceneManager-Linux-CLI-v0.1.3.tar.gz user@server:~
-ssh -t user@server
-```
-
-Then run the extraction, setup, and launch commands above on the server.
-Amazon credentials are entered on Linux itself; they are not transferred from
-Windows.
-
-Use an interactive TTY. Do not pipe passwords or codes into the program or put
-them in command-line arguments, environment variables, cron, or unattended jobs.
 
 ### Updating an existing Linux installation
 
