@@ -98,15 +98,7 @@ enough.
 
 ### 2. Extract the complete Linux release
 
-From the directory containing the downloaded archive:
-
-```bash
-tar -xzf AlexaSceneManager-Linux-CLI-v0.1.3.tar.gz
-cd alexa-scene-manager-linux
-```
-
-If using a repository checkout with a `linux` subdirectory, use `cd linux`
-instead.
+Checkout the repository with the `linux` subdirectory, and use `cd linux`.
 
 ### 3. Install dependencies
 
@@ -140,20 +132,6 @@ application itself does not install system packages or elevate privileges.
 ```bash
 ./manage-alexa-scenes.sh --help
 ```
-
-### SSH access
-
-Replace `user@server` with your own SSH destination. To transfer the source
-archive from another computer and open an interactive server session:
-
-```bash
-scp AlexaSceneManager-Linux-CLI-v0.1.3.tar.gz user@server:~
-ssh -t user@server
-```
-
-On the server, run the extraction, dependency, and launch commands above.
-Do not pipe credentials into the session or application.
-Password and OTP characters are not echoed or placed in shell command history.
 
 ### Updating an existing installation
 
